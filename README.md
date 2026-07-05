@@ -1,1 +1,2 @@
-# typescript
+# Complete Typescript Course
+
